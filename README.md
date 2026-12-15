@@ -7,7 +7,7 @@
   ### Informações Pessoais:
   Nome: **Naomi Marra Marcondes** <br>
   Formação: **Tecnólogo em Análise e Desenvolvimento de Sistemas** <br>
-  Progresso: **5 de 6 Semestres - [■■■■◧□ 83%]** <br>
+  Progresso: **5 de 6 Semestres - [■■■■▣□ 83%]** <br>
   Objetivo: **Futura Dev Full-Stack** <br>
   Contato: [LinkedIn](https://www.linkedin.com/in/naomi-mmr/?locale=en)
 
