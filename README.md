@@ -7,16 +7,17 @@
   ### Informações Pessoais:
   Nome: **Naomi Marra Marcondes** <br>
   Formação: **Tecnólogo em Análise e Desenvolvimento de Sistemas** <br>
-  Progresso: **4 de 6 Semestres - [■■■■□□ 66%]** <br>
+  Progresso: **5 de 6 Semestres - [■■■■◧□ 83%]** <br>
   Objetivo: **Futura Dev Full-Stack** <br>
-  Contato: [LinkedIn]([https://google.com](https://www.linkedin.com/in/naomi-mmr/?locale=en))
+  Contato: [LinkedIn](https://www.linkedin.com/in/naomi-mmr/?locale=en)
 
   ---
 
   ### Habilidades:
+  
+  Linguagens: **Javascript, HTML, CSS, Java, PHP, C, Python** <br>
+  Frameworks e Bancos: **React, Electron, MySQL, SQLite**
   Idiomas: **Português, Inglês, Espanhol, Francês** <br>
-  Linguagens: **Java, Javascript, HTML, CSS, PHP, Python, C** <br>
-  Extras: **SQL, SQLite, Electron**
   
   ---
 
