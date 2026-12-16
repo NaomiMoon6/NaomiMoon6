@@ -23,7 +23,7 @@
 
   ### Sobre mim
 
-  Meu nome é Naomi,sou estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário São Lourenço. Minha paixão pela tecnologia começou na infância, tornando natural   a escolha de seguir carreira na área de TI. Sou uma profissional esforçada e metódica, característica que se reflete na minha persistência até ver cada projeto concluído.
+  Meu nome é Naomi, sou estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário São Lourenço. Minha paixão pela tecnologia começou na infância, tornando natural   a escolha de seguir carreira na área de TI. Sou uma profissional esforçada e metódica, característica que se reflete na minha persistência até ver cada projeto concluído.
     
 </td>
 <td valign="top">
