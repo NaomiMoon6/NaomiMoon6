@@ -9,24 +9,35 @@
   Formação: **Tecnólogo em Análise e Desenvolvimento de Sistemas** <br>
   Progresso: **5 de 6 Semestres - [■■■■▣□ 83%]** <br>
   Objetivo: **Futura Dev Full-Stack** <br>
-  Contato: [LinkedIn](https://www.linkedin.com/in/naomi-mmr/?locale=en)
+  Contato: [LinkedIn](https://www.linkedin.com/in/naomi-mmr/?locale=en) | [Meu Portfolio](https://naomimoon6.github.io/Portfolio/)
 
   ---
 
   ### Habilidades:
   
   Linguagens: **Javascript, HTML, CSS, Java, PHP, C, Python** <br>
-  Frameworks e Bancos: **React, Electron, MySQL, SQLite**
+  Frameworks e Bancos: **React, Electron, MySQL, SQLite** <br>
   Idiomas: **Português, Inglês, Espanhol, Francês** <br>
   
   ---
 
-<img src="https://skillicons.dev/icons?i=javascript,css,html,php,mysql,python,java,c&theme=dark" />
+  ### Sobre mim
+
+  Meu nome é Naomi,sou estudante de Análise e Desenvolvimento de Sistemas no Centro Universitário São Lourenço. Minha paixão pela tecnologia começou na infância, tornando natural   a escolha de seguir carreira na área de TI. Sou uma profissional esforçada e metódica, característica que se reflete na minha persistência até ver cada projeto concluído.
     
 </td>
 <td valign="top">
-
+  ㅤㅤㅤ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 <img src="https://raw.githubusercontent.com/NaomiMoon6/NaomiMoon6/refs/heads/main/cat-face.svg"/>
+
+---
+
+  ### Ferramentas 
+
+<img src="https://skillicons.dev/icons?i=javascript,react,nodejs,css,html,electron&theme=dark" />
+<img src="https://skillicons.dev/icons?i=php,mysql,java,c,cpp,python&theme=dark" />
+  ㅤ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
 </td>
 </tr>
+
