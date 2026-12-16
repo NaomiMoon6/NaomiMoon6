@@ -4,7 +4,7 @@
   
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A97BF7&width=435&separator=%3C&lines=System.out.println%28%22Hello%2C+World!%22%29;%3Cconsole.log%28%22Hello%2C+World!%22%29;%3Cprint%28%22Hello%2C+World!%22%29%3Cecho+%22Hello%2C+World!%22;%3Cprintf%28%22Hello%2C+World!%5Cn%22%29;)](https://git.io/typing-svg)
   
-  ### Informações Pessoais:
+  ### Informações Pessoais
   Nome: **Naomi Marra Marcondes** <br>
   Formação: **Tecnólogo em Análise e Desenvolvimento de Sistemas** <br>
   Progresso: **5 de 6 Semestres - [■■■■▣□ 83%]** <br>
@@ -13,7 +13,7 @@
 
   ---
 
-  ### Habilidades:
+  ### Habilidades
   
   Linguagens: **Javascript, HTML, CSS, Java, PHP, C, Python** <br>
   Frameworks e Bancos: **React, Electron, MySQL, SQLite** <br>
